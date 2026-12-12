@@ -76,7 +76,6 @@ I enjoy turning ideas into practical applications and sharing my learning journe
 
 I'm always happy to connect with fellow developers, exchange ideas, and collaborate on interesting projects.
 
-- 🌐 **Portfolio:** https://raveenrv-portfolio.netlify.app/
 - 💼 **LinkedIn:** https://www.linkedin.com/in/raveenrv-in/
 - 📧 **Email:** raveenrv92@gmail.com
 
